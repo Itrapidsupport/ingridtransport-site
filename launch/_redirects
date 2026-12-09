@@ -1,0 +1,21 @@
+# Old IONOS-era site URLs (backup: engagements/ingrid-transport/old-site-backup) -> new one-page site
+/index.html      /                301
+/index.php       /                301
+/index           /                301
+/home            /                301
+/services.php    /#services       301
+/services.html   /#services       301
+/services        /#services       301
+/contact.php     /#contact        301
+/contact.html    /#contact        301
+/contact         /#contact        301
+/about.html      /#approach       301
+/about.php       /#approach       301
+/about           /#approach       301
+/careers.php     /#contact        301
+/careers.html    /#contact        301
+/careers         /#contact        301
+/www.avaal.com   /                301
+/images/*        /                301
+/css/*           /                301
+/js/*            /                301
